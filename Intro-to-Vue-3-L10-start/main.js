@@ -1,0 +1,13 @@
+const app = Vue.createApp({
+  data() {
+    return {
+      cart: [],
+      premium: true,
+    };
+  },
+  methods: {
+    updateCart() {
+      this.cart += 1;
+    },
+  },
+});
